@@ -1,14 +1,19 @@
-import { useState } from "react"
+import { useEffect, useState } from "react"
 import Header from "./components/Header"
 import Guitar from "./components/Guitar"
 
 
 function App() {
 
-    //State
     const [auth, setAuth] = useState(false)
 
-    console.log(auth)
+    useEffect(() => {
+        console.log('componente listo')
+    }, [auth])
+
+    setTimeout(() => {
+        setAuth(true)
+    }, 3000)
 
     return (
         <>
